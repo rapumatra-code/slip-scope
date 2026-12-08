@@ -1,0 +1,2380 @@
+{
+  "tool": "SlipScope",
+  "captured_at": "2026-12-08T03:24:04Z",
+  "source": "live",
+  "endpoints": {
+    "solana_trending_pools": "https://api.coingecko.com/api/v3/onchain/networks/solana/trending_pools",
+    "solana_new_pools": "https://api.coingecko.com/api/v3/onchain/networks/solana/new_pools",
+    "sol_price": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true"
+  },
+  "attribution": "Data by CoinGecko (https://www.coingecko.com)",
+  "methodology": "Constant-product impact = T/(R/2+T); max trade at target s = s*(R/2)/(1-s); execution score = depth 40 + turnover sanity 20 + age 15 + trader breadth 15 + flow balance 10. Estimates only; not financial advice.",
+  "summary": {
+    "pool_count": 40,
+    "trending_count": 20,
+    "new_count": 20,
+    "median_reserve_usd": 9469.71,
+    "median_max_trade_1pct_usd": 47.83,
+    "fragile_or_micro_count": 34,
+    "new_pool_under_24h_count": 23,
+    "clean_at_your_size_count": 4,
+    "sol_price_usd": 59.33,
+    "sol_change_24h_pct": -3.3953736830834904,
+    "trade_usd": 2500.0,
+    "trade_in_sol": 42.1372,
+    "fee_bps_assumption": 25.0
+  },
+  "pools": [
+    {
+      "name": "ZEC / SOL",
+      "base_symbol": "ZEC",
+      "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "dex": "orca",
+      "origin": "trending",
+      "reserve_usd": 2834824.4862,
+      "volume_h24_usd": 11770766.1016271,
+      "volume_h1_usd": 650433.076273897,
+      "buys_h24": 15570,
+      "sells_h24": 14195,
+      "unique_traders_h24": 2683,
+      "buy_share_pct": 52.3,
+      "base_price_usd": 764.1785271134593,
+      "change_h24_pct": -3.877,
+      "change_h1_pct": 0.971,
+      "pool_created_at": "2026-05-09T02:35:31Z",
+      "age_hours": 5112.81,
+      "depth_tier": "Solid",
+      "heat": "Overheated",
+      "vol_reserve_ratio": 4.152,
+      "flags": [
+        "OVERHEATED: 24h volume is 4.2x reserve"
+      ],
+      "execution_score": 90.0,
+      "score_parts": {
+        "depth": 34.5,
+        "turnover_sanity": 16.3,
+        "age": 15.0,
+        "trader_breadth": 14.7,
+        "flow_balance": 9.5
+      },
+      "max_trade_usd": {
+        "0.5pct": 7122.67,
+        "1pct": 14317.3,
+        "2pct": 28926.78
+      },
+      "impact_by_size_pct": {
+        "100": 0.007,
+        "500": 0.035,
+        "1000": 0.071,
+        "5000": 0.352,
+        "10000": 0.701,
+        "50000": 3.407
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 0.1761,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 0.4261,
+        "one_way_cost_usd": 10.65,
+        "round_trip_cost_pct_est": 0.8521,
+        "round_trip_cost_usd_est": 21.3
+      },
+      "chunks_for_1pct": 1,
+      "verdict": "Clean execution at this size"
+    },
+    {
+      "name": "CATE / SOL",
+      "base_symbol": "CATE",
+      "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 1247784.9279,
+      "volume_h24_usd": 336572.466789687,
+      "volume_h1_usd": 16162.4037978338,
+      "buys_h24": 1835,
+      "sells_h24": 1627,
+      "unique_traders_h24": 1106,
+      "buy_share_pct": 53.0,
+      "base_price_usd": 0.019093810512426822,
+      "change_h24_pct": 5.365,
+      "change_h1_pct": 2.527,
+      "pool_created_at": "2026-07-26T16:32:43Z",
+      "age_hours": 3226.86,
+      "depth_tier": "Solid",
+      "heat": "Active",
+      "vol_reserve_ratio": 0.27,
+      "flags": [],
+      "execution_score": 88.4,
+      "score_parts": {
+        "depth": 31.0,
+        "turnover_sanity": 20.0,
+        "age": 15.0,
+        "trader_breadth": 13.0,
+        "flow_balance": 9.4
+      },
+      "max_trade_usd": {
+        "0.5pct": 3135.14,
+        "1pct": 6301.94,
+        "2pct": 12732.5
+      },
+      "impact_by_size_pct": {
+        "100": 0.016,
+        "500": 0.08,
+        "1000": 0.16,
+        "5000": 0.795,
+        "10000": 1.578,
+        "50000": 7.42
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 0.3991,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 0.6491,
+        "one_way_cost_usd": 16.23,
+        "round_trip_cost_pct_est": 1.2982,
+        "round_trip_cost_usd_est": 32.46
+      },
+      "chunks_for_1pct": 1,
+      "verdict": "Clean execution at this size"
+    },
+    {
+      "name": "AVA / SOL",
+      "base_symbol": "AVA",
+      "address": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+      "dex": "raydium",
+      "origin": "trending",
+      "reserve_usd": 970418.9139,
+      "volume_h24_usd": 1694992.6858222,
+      "volume_h1_usd": 40250.1988310499,
+      "buys_h24": 9538,
+      "sells_h24": 9697,
+      "unique_traders_h24": 732,
+      "buy_share_pct": 49.6,
+      "base_price_usd": 0.008239874539516658,
+      "change_h24_pct": -6.051,
+      "change_h1_pct": 1.794,
+      "pool_created_at": "2024-11-13T19:03:45Z",
+      "age_hours": 18104.34,
+      "depth_tier": "Thin",
+      "heat": "Hot",
+      "vol_reserve_ratio": 1.747,
+      "flags": [],
+      "execution_score": 85.6,
+      "score_parts": {
+        "depth": 29.9,
+        "turnover_sanity": 18.5,
+        "age": 15.0,
+        "trader_breadth": 12.3,
+        "flow_balance": 9.9
+      },
+      "max_trade_usd": {
+        "0.5pct": 2438.24,
+        "1pct": 4901.11,
+        "2pct": 9902.23
+      },
+      "impact_by_size_pct": {
+        "100": 0.021,
+        "500": 0.103,
+        "1000": 0.206,
+        "5000": 1.02,
+        "10000": 2.019,
+        "50000": 9.342
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 0.5126,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 0.7626,
+        "one_way_cost_usd": 19.07,
+        "round_trip_cost_pct_est": 1.5252,
+        "round_trip_cost_usd_est": 38.13
+      },
+      "chunks_for_1pct": 1,
+      "verdict": "Acceptable \u2014 set slippage tolerance above the estimate"
+    },
+    {
+      "name": "CLAUDIA / SOL",
+      "base_symbol": "CLAUDIA",
+      "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 495652.5428,
+      "volume_h24_usd": 1221215.39076065,
+      "volume_h1_usd": 26943.7683364207,
+      "buys_h24": 5819,
+      "sells_h24": 5811,
+      "unique_traders_h24": 2500,
+      "buy_share_pct": 50.0,
+      "base_price_usd": 0.01169052526667011,
+      "change_h24_pct": 14.401,
+      "change_h1_pct": 2.387,
+      "pool_created_at": "2026-10-07T01:44:30Z",
+      "age_hours": 1489.66,
+      "depth_tier": "Thin",
+      "heat": "Hot",
+      "vol_reserve_ratio": 2.464,
+      "flags": [],
+      "execution_score": 84.3,
+      "score_parts": {
+        "depth": 27.0,
+        "turnover_sanity": 17.7,
+        "age": 15.0,
+        "trader_breadth": 14.6,
+        "flow_balance": 10.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 1245.36,
+        "1pct": 2503.3,
+        "2pct": 5057.68
+      },
+      "impact_by_size_pct": {
+        "100": 0.04,
+        "500": 0.201,
+        "1000": 0.402,
+        "5000": 1.978,
+        "10000": 3.879,
+        "50000": 16.788
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 0.9987,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 1.2487,
+        "one_way_cost_usd": 31.22,
+        "round_trip_cost_pct_est": 2.4974,
+        "round_trip_cost_usd_est": 62.43
+      },
+      "chunks_for_1pct": 1,
+      "verdict": "Acceptable \u2014 set slippage tolerance above the estimate"
+    },
+    {
+      "name": "QTC / USDC",
+      "base_symbol": "QTC",
+      "address": "EQp1nZgMJPkbvoYeCkrFpAUdhfzM65TvxtXdBc2BjGN5",
+      "dex": "raydium-clmm",
+      "origin": "trending",
+      "reserve_usd": 1131832.2229,
+      "volume_h24_usd": 508050.361728371,
+      "volume_h1_usd": 6060.6172823403,
+      "buys_h24": 1281,
+      "sells_h24": 1474,
+      "unique_traders_h24": 844,
+      "buy_share_pct": 46.5,
+      "base_price_usd": 34.870740352328234,
+      "change_h24_pct": -13.297,
+      "change_h1_pct": -0.43,
+      "pool_created_at": "2026-11-12T15:26:12Z",
+      "age_hours": 611.96,
+      "depth_tier": "Solid",
+      "heat": "Active",
+      "vol_reserve_ratio": 0.449,
+      "flags": [],
+      "execution_score": 83.3,
+      "score_parts": {
+        "depth": 30.5,
+        "turnover_sanity": 20.0,
+        "age": 11.0,
+        "trader_breadth": 12.5,
+        "flow_balance": 9.3
+      },
+      "max_trade_usd": {
+        "0.5pct": 2843.8,
+        "1pct": 5716.32,
+        "2pct": 11549.31
+      },
+      "impact_by_size_pct": {
+        "100": 0.018,
+        "500": 0.088,
+        "1000": 0.176,
+        "5000": 0.876,
+        "10000": 1.736,
+        "50000": 8.118
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 0.4398,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 0.6898,
+        "one_way_cost_usd": 17.25,
+        "round_trip_cost_pct_est": 1.3796,
+        "round_trip_cost_usd_est": 34.49
+      },
+      "chunks_for_1pct": 1,
+      "verdict": "Clean execution at this size"
+    },
+    {
+      "name": "Fartcoin / SOL",
+      "base_symbol": "Fartcoin",
+      "address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+      "dex": "raydium",
+      "origin": "trending",
+      "reserve_usd": 3693931.573,
+      "volume_h24_usd": 479835.52445704,
+      "volume_h1_usd": 5954.7105666291,
+      "buys_h24": 877,
+      "sells_h24": 946,
+      "unique_traders_h24": 225,
+      "buy_share_pct": 48.1,
+      "base_price_usd": 0.060295567717605754,
+      "change_h24_pct": -1.644,
+      "change_h1_pct": -0.439,
+      "pool_created_at": "2024-10-18T06:09:47Z",
+      "age_hours": 18741.24,
+      "depth_tier": "Solid",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.13,
+      "flags": [],
+      "execution_score": 80.8,
+      "score_parts": {
+        "depth": 35.7,
+        "turnover_sanity": 10.4,
+        "age": 15.0,
+        "trader_breadth": 10.1,
+        "flow_balance": 9.6
+      },
+      "max_trade_usd": {
+        "0.5pct": 9281.24,
+        "1pct": 18656.22,
+        "2pct": 37693.18
+      },
+      "impact_by_size_pct": {
+        "100": 0.005,
+        "500": 0.027,
+        "1000": 0.054,
+        "5000": 0.27,
+        "10000": 0.539,
+        "50000": 2.636
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 0.1352,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 0.3852,
+        "one_way_cost_usd": 9.63,
+        "round_trip_cost_pct_est": 0.7703,
+        "round_trip_cost_usd_est": 19.26
+      },
+      "chunks_for_1pct": 1,
+      "verdict": "Clean execution at this size"
+    },
+    {
+      "name": "mihao / SOL",
+      "base_symbol": "mihao",
+      "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 221562.6647,
+      "volume_h24_usd": 689212.780011702,
+      "volume_h1_usd": 5514.6230025726,
+      "buys_h24": 5137,
+      "sells_h24": 3256,
+      "unique_traders_h24": 2096,
+      "buy_share_pct": 61.2,
+      "base_price_usd": 0.003368356449083499,
+      "change_h24_pct": 12.296,
+      "change_h1_pct": 2.673,
+      "pool_created_at": "2026-10-25T16:43:15Z",
+      "age_hours": 1042.68,
+      "depth_tier": "Fragile",
+      "heat": "Overheated",
+      "vol_reserve_ratio": 3.111,
+      "flags": [
+        "FRAGILE_LIQUIDITY: reserve $221,563",
+        "OVERHEATED: 24h volume is 3.1x reserve"
+      ],
+      "execution_score": 77.5,
+      "score_parts": {
+        "depth": 23.5,
+        "turnover_sanity": 17.0,
+        "age": 15.0,
+        "trader_breadth": 14.2,
+        "flow_balance": 7.8
+      },
+      "max_trade_usd": {
+        "0.5pct": 556.69,
+        "1pct": 1119.0,
+        "2pct": 2260.84
+      },
+      "impact_by_size_pct": {
+        "100": 0.09,
+        "500": 0.449,
+        "1000": 0.895,
+        "5000": 4.318,
+        "10000": 8.279,
+        "50000": 31.098
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 2.2069,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 2.4569,
+        "one_way_cost_usd": 61.42,
+        "round_trip_cost_pct_est": 4.9138,
+        "round_trip_cost_usd_est": 122.84
+      },
+      "chunks_for_1pct": 3,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "QI / SOL",
+      "base_symbol": "QI",
+      "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 92039.8519,
+      "volume_h24_usd": 192176.154804534,
+      "volume_h1_usd": 2906.8439071941,
+      "buys_h24": 2022,
+      "sells_h24": 1948,
+      "unique_traders_h24": 1367,
+      "buy_share_pct": 50.9,
+      "base_price_usd": 0.0007105795289795718,
+      "change_h24_pct": -20.803,
+      "change_h1_pct": 0.489,
+      "pool_created_at": "2026-10-09T04:48:07Z",
+      "age_hours": 1438.6,
+      "depth_tier": "Fragile",
+      "heat": "Hot",
+      "vol_reserve_ratio": 2.088,
+      "flags": [
+        "FRAGILE_LIQUIDITY: reserve $92,040"
+      ],
+      "execution_score": 75.9,
+      "score_parts": {
+        "depth": 19.6,
+        "turnover_sanity": 18.1,
+        "age": 15.0,
+        "trader_breadth": 13.4,
+        "flow_balance": 9.8
+      },
+      "max_trade_usd": {
+        "0.5pct": 231.26,
+        "1pct": 464.85,
+        "2pct": 939.18
+      },
+      "impact_by_size_pct": {
+        "100": 0.217,
+        "500": 1.075,
+        "1000": 2.127,
+        "5000": 9.8,
+        "10000": 17.851,
+        "50000": 52.073
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 5.1525,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 5.4025,
+        "one_way_cost_usd": 135.06,
+        "round_trip_cost_pct_est": 10.805,
+        "round_trip_cost_usd_est": 270.13
+      },
+      "chunks_for_1pct": 6,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "JOB / SOL",
+      "base_symbol": "JOB",
+      "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 216193.8484,
+      "volume_h24_usd": 1043751.93149994,
+      "volume_h1_usd": 46641.3486760733,
+      "buys_h24": 10990,
+      "sells_h24": 10413,
+      "unique_traders_h24": 638,
+      "buy_share_pct": 51.3,
+      "base_price_usd": 0.003847276047807642,
+      "change_h24_pct": -12.471,
+      "change_h1_pct": -4.522,
+      "pool_created_at": "2026-10-27T19:13:28Z",
+      "age_hours": 992.18,
+      "depth_tier": "Fragile",
+      "heat": "Overheated",
+      "vol_reserve_ratio": 4.828,
+      "flags": [
+        "FRAGILE_LIQUIDITY: reserve $216,194",
+        "OVERHEATED: 24h volume is 4.8x reserve"
+      ],
+      "execution_score": 75.9,
+      "score_parts": {
+        "depth": 23.3,
+        "turnover_sanity": 15.9,
+        "age": 15.0,
+        "trader_breadth": 12.0,
+        "flow_balance": 9.7
+      },
+      "max_trade_usd": {
+        "0.5pct": 543.2,
+        "1pct": 1091.89,
+        "2pct": 2206.06
+      },
+      "impact_by_size_pct": {
+        "100": 0.092,
+        "500": 0.46,
+        "1000": 0.917,
+        "5000": 4.421,
+        "10000": 8.468,
+        "50000": 31.626
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 2.2605,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 2.5105,
+        "one_way_cost_usd": 62.76,
+        "round_trip_cost_pct_est": 5.0209,
+        "round_trip_cost_usd_est": 125.52
+      },
+      "chunks_for_1pct": 3,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "Pois / SOL",
+      "base_symbol": "Pois",
+      "address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 119377.7957,
+      "volume_h24_usd": 816255.334713415,
+      "volume_h1_usd": 7883.7439870737,
+      "buys_h24": 8983,
+      "sells_h24": 6200,
+      "unique_traders_h24": 4092,
+      "buy_share_pct": 59.2,
+      "base_price_usd": 0.001804892356299228,
+      "change_h24_pct": -15.368,
+      "change_h1_pct": -3.523,
+      "pool_created_at": "2025-09-25T05:26:21Z",
+      "age_hours": 10533.96,
+      "depth_tier": "Fragile",
+      "heat": "Overheated",
+      "vol_reserve_ratio": 6.838,
+      "flags": [
+        "FRAGILE_LIQUIDITY: reserve $119,378",
+        "OVERHEATED: 24h volume is 6.8x reserve"
+      ],
+      "execution_score": 74.0,
+      "score_parts": {
+        "depth": 20.8,
+        "turnover_sanity": 15.0,
+        "age": 15.0,
+        "trader_breadth": 15.0,
+        "flow_balance": 8.2
+      },
+      "max_trade_usd": {
+        "0.5pct": 299.94,
+        "1pct": 602.92,
+        "2pct": 1218.14
+      },
+      "impact_by_size_pct": {
+        "100": 0.167,
+        "500": 0.831,
+        "1000": 1.648,
+        "5000": 7.729,
+        "10000": 14.349,
+        "50000": 45.583
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 4.02,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 4.27,
+        "one_way_cost_usd": 106.75,
+        "round_trip_cost_pct_est": 8.54,
+        "round_trip_cost_usd_est": 213.5
+      },
+      "chunks_for_1pct": 5,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "Pistacio / SOL",
+      "base_symbol": "Pistacio",
+      "address": "22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 42816.2446,
+      "volume_h24_usd": 880979.666435136,
+      "volume_h1_usd": 4688.6920461941,
+      "buys_h24": 12199,
+      "sells_h24": 8600,
+      "unique_traders_h24": 3880,
+      "buy_share_pct": 58.7,
+      "base_price_usd": 0.00014339992674681945,
+      "change_h24_pct": 251.293,
+      "change_h1_pct": -16.482,
+      "pool_created_at": "2026-08-25T19:22:21Z",
+      "age_hours": 2504.03,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 20.576,
+      "flags": [
+        "MICRO_LIQUIDITY: reserve $42,816 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 20.6x reserve \u2014 verify flow is real",
+        "PRICE_MOON_24H: +251% in 24h \u2014 exit liquidity may be crowded"
+      ],
+      "execution_score": 66.7,
+      "score_parts": {
+        "depth": 16.3,
+        "turnover_sanity": 12.1,
+        "age": 15.0,
+        "trader_breadth": 15.0,
+        "flow_balance": 8.3
+      },
+      "max_trade_usd": {
+        "0.5pct": 107.58,
+        "1pct": 216.24,
+        "2pct": 436.9
+      },
+      "impact_by_size_pct": {
+        "100": 0.465,
+        "500": 2.282,
+        "1000": 4.463,
+        "5000": 18.934,
+        "10000": 31.839,
+        "50000": 70.02
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 10.4567,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 10.7067,
+        "one_way_cost_usd": 267.67,
+        "round_trip_cost_pct_est": 21.4134,
+        "round_trip_cost_usd_est": 535.33
+      },
+      "chunks_for_1pct": 12,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "Suzy / SOL",
+      "base_symbol": "Suzy",
+      "address": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 47361.5031,
+      "volume_h24_usd": 250781.257335042,
+      "volume_h1_usd": 26707.7416134573,
+      "buys_h24": 2432,
+      "sells_h24": 2206,
+      "unique_traders_h24": 1294,
+      "buy_share_pct": 52.4,
+      "base_price_usd": 0.0004108014351509491,
+      "change_h24_pct": -1.702,
+      "change_h1_pct": -12.782,
+      "pool_created_at": "2026-12-04T12:30:50Z",
+      "age_hours": 86.89,
+      "depth_tier": "Micro",
+      "heat": "Overheated",
+      "vol_reserve_ratio": 5.295,
+      "flags": [
+        "YOUNG_POOL: created 3.6d ago",
+        "MICRO_LIQUIDITY: reserve $47,362 \u2014 even $500 moves price hard",
+        "OVERHEATED: 24h volume is 5.3x reserve"
+      ],
+      "execution_score": 62.3,
+      "score_parts": {
+        "depth": 16.8,
+        "turnover_sanity": 15.7,
+        "age": 7.0,
+        "trader_breadth": 13.3,
+        "flow_balance": 9.5
+      },
+      "max_trade_usd": {
+        "0.5pct": 119.0,
+        "1pct": 239.2,
+        "2pct": 483.28
+      },
+      "impact_by_size_pct": {
+        "100": 0.421,
+        "500": 2.068,
+        "1000": 4.052,
+        "5000": 17.433,
+        "10000": 29.691,
+        "50000": 67.86
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 9.549,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 9.799,
+        "one_way_cost_usd": 244.98,
+        "round_trip_cost_pct_est": 19.598,
+        "round_trip_cost_usd_est": 489.95
+      },
+      "chunks_for_1pct": 11,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "duh / SOL",
+      "base_symbol": "duh",
+      "address": "3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 28100.8175,
+      "volume_h24_usd": 322914.40163957,
+      "volume_h1_usd": 1332.3520088368,
+      "buys_h24": 4946,
+      "sells_h24": 3990,
+      "unique_traders_h24": 1712,
+      "buy_share_pct": 55.3,
+      "base_price_usd": 0.00011963325102702477,
+      "change_h24_pct": 26.625,
+      "change_h1_pct": 3.053,
+      "pool_created_at": "2026-11-10T18:20:18Z",
+      "age_hours": 657.06,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 11.491,
+      "flags": [
+        "MICRO_LIQUIDITY: reserve $28,101 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 11.5x reserve \u2014 verify flow is real"
+      ],
+      "execution_score": 61.9,
+      "score_parts": {
+        "depth": 14.5,
+        "turnover_sanity": 13.6,
+        "age": 11.0,
+        "trader_breadth": 13.9,
+        "flow_balance": 8.9
+      },
+      "max_trade_usd": {
+        "0.5pct": 70.61,
+        "1pct": 141.92,
+        "2pct": 286.74
+      },
+      "impact_by_size_pct": {
+        "100": 0.707,
+        "500": 3.436,
+        "1000": 6.644,
+        "5000": 26.246,
+        "10000": 41.579,
+        "50000": 78.064
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 15.1054,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 15.3554,
+        "one_way_cost_usd": 383.88,
+        "round_trip_cost_pct_est": 30.7107,
+        "round_trip_cost_usd_est": 767.77
+      },
+      "chunks_for_1pct": 18,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "Blip / WBTC",
+      "base_symbol": "Blip",
+      "address": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 49703.8603,
+      "volume_h24_usd": 739624.499122004,
+      "volume_h1_usd": 4795.5995319206,
+      "buys_h24": 6847,
+      "sells_h24": 5252,
+      "unique_traders_h24": 3421,
+      "buy_share_pct": 56.6,
+      "base_price_usd": 0.00028077526256265666,
+      "change_h24_pct": 4.295,
+      "change_h1_pct": 1.537,
+      "pool_created_at": "2026-12-06T12:26:44Z",
+      "age_hours": 38.96,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 14.881,
+      "flags": [
+        "YOUNG_POOL: created 1.6d ago",
+        "MICRO_LIQUIDITY: reserve $49,704 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 14.9x reserve \u2014 verify flow is real"
+      ],
+      "execution_score": 60.7,
+      "score_parts": {
+        "depth": 17.0,
+        "turnover_sanity": 13.0,
+        "age": 7.0,
+        "trader_breadth": 15.0,
+        "flow_balance": 8.7
+      },
+      "max_trade_usd": {
+        "0.5pct": 124.88,
+        "1pct": 251.03,
+        "2pct": 507.18
+      },
+      "impact_by_size_pct": {
+        "100": 0.401,
+        "500": 1.972,
+        "1000": 3.868,
+        "5000": 16.749,
+        "10000": 28.693,
+        "50000": 66.799
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 9.1401,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 9.3901,
+        "one_way_cost_usd": 234.75,
+        "round_trip_cost_pct_est": 18.7802,
+        "round_trip_cost_usd_est": 469.51
+      },
+      "chunks_for_1pct": 10,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "SATINU / SOL",
+      "base_symbol": "SATINU",
+      "address": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 120167.4056,
+      "volume_h24_usd": 3419956.01139221,
+      "volume_h1_usd": 58025.0161128728,
+      "buys_h24": 256492,
+      "sells_h24": 171577,
+      "unique_traders_h24": 10757,
+      "buy_share_pct": 59.9,
+      "base_price_usd": 0.002921665085319386,
+      "change_h24_pct": 756.386,
+      "change_h1_pct": -17.009,
+      "pool_created_at": "2026-12-07T04:47:44Z",
+      "age_hours": 22.61,
+      "depth_tier": "Fragile",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 28.46,
+      "flags": [
+        "NEW_POOL: created 22.6h ago \u2014 liquidity can vanish or be pulled",
+        "FRAGILE_LIQUIDITY: reserve $120,167",
+        "EXTREME_TURNOVER: 24h volume is 28.5x reserve \u2014 verify flow is real",
+        "PRICE_MOON_24H: +756% in 24h \u2014 exit liquidity may be crowded"
+      ],
+      "execution_score": 57.1,
+      "score_parts": {
+        "depth": 20.8,
+        "turnover_sanity": 11.3,
+        "age": 2.0,
+        "trader_breadth": 15.0,
+        "flow_balance": 8.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 301.93,
+        "1pct": 606.91,
+        "2pct": 1226.2
+      },
+      "impact_by_size_pct": {
+        "100": 0.166,
+        "500": 0.825,
+        "1000": 1.637,
+        "5000": 7.682,
+        "10000": 14.269,
+        "50000": 45.42
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 3.9947,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 4.2447,
+        "one_way_cost_usd": 106.12,
+        "round_trip_cost_pct_est": 8.4893,
+        "round_trip_cost_usd_est": 212.23
+      },
+      "chunks_for_1pct": 5,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "BITCOINER / WBTC",
+      "base_symbol": "BITCOINER",
+      "address": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 38031.8244,
+      "volume_h24_usd": 1528694.73723345,
+      "volume_h1_usd": 12599.3176204256,
+      "buys_h24": 19051,
+      "sells_h24": 12748,
+      "unique_traders_h24": 6596,
+      "buy_share_pct": 59.9,
+      "base_price_usd": 0.00016367825371939288,
+      "change_h24_pct": -66.179,
+      "change_h1_pct": 23.265,
+      "pool_created_at": "2026-12-07T01:03:45Z",
+      "age_hours": 26.34,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 40.195,
+      "flags": [
+        "YOUNG_POOL: created 1.1d ago",
+        "MICRO_LIQUIDITY: reserve $38,032 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 40.2x reserve \u2014 verify flow is real",
+        "PRICE_CRASH_24H: -66% in 24h"
+      ],
+      "execution_score": 56.2,
+      "score_parts": {
+        "depth": 15.8,
+        "turnover_sanity": 10.4,
+        "age": 7.0,
+        "trader_breadth": 15.0,
+        "flow_balance": 8.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 95.56,
+        "1pct": 192.08,
+        "2pct": 388.08
+      },
+      "impact_by_size_pct": {
+        "100": 0.523,
+        "500": 2.562,
+        "1000": 4.996,
+        "5000": 20.82,
+        "10000": 34.464,
+        "50000": 72.447
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 11.6193,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 11.8693,
+        "one_way_cost_usd": 296.73,
+        "round_trip_cost_pct_est": 23.7386,
+        "round_trip_cost_usd_est": 593.47
+      },
+      "chunks_for_1pct": 14,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "QBTC / SOL",
+      "base_symbol": "QBTC",
+      "address": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 15785.8757,
+      "volume_h24_usd": 217505.145442198,
+      "volume_h1_usd": 1153.8214123868,
+      "buys_h24": 3644,
+      "sells_h24": 1993,
+      "unique_traders_h24": 2055,
+      "buy_share_pct": 64.6,
+      "base_price_usd": 6.33202230519331e-05,
+      "change_h24_pct": -59.535,
+      "change_h1_pct": 1.23,
+      "pool_created_at": "2026-12-06T16:47:42Z",
+      "age_hours": 34.61,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 13.778,
+      "flags": [
+        "YOUNG_POOL: created 1.4d ago",
+        "MICRO_LIQUIDITY: reserve $15,786 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 13.8x reserve \u2014 verify flow is real",
+        "PRICE_CRASH_24H: -60% in 24h"
+      ],
+      "execution_score": 53.5,
+      "score_parts": {
+        "depth": 12.0,
+        "turnover_sanity": 13.2,
+        "age": 7.0,
+        "trader_breadth": 14.2,
+        "flow_balance": 7.1
+      },
+      "max_trade_usd": {
+        "0.5pct": 39.66,
+        "1pct": 79.73,
+        "2pct": 161.08
+      },
+      "impact_by_size_pct": {
+        "100": 1.251,
+        "500": 5.957,
+        "1000": 11.245,
+        "5000": 38.781,
+        "10000": 55.888,
+        "50000": 86.366
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 24.0548,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 24.3048,
+        "one_way_cost_usd": 607.62,
+        "round_trip_cost_pct_est": 48.6096,
+        "round_trip_cost_usd_est": 1215.24
+      },
+      "chunks_for_1pct": 32,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "Poppy / SOL",
+      "base_symbol": "Poppy",
+      "address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 40499.1476,
+      "volume_h24_usd": 2347950.31686042,
+      "volume_h1_usd": 36126.1019562634,
+      "buys_h24": 30429,
+      "sells_h24": 24544,
+      "unique_traders_h24": 8006,
+      "buy_share_pct": 55.4,
+      "base_price_usd": 0.000305721973562435,
+      "change_h24_pct": 1215.905,
+      "change_h1_pct": -12.835,
+      "pool_created_at": "2026-12-07T15:25:48Z",
+      "age_hours": 11.97,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 57.975,
+      "flags": [
+        "NEW_POOL: created 12.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $40,499 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 58.0x reserve \u2014 verify flow is real",
+        "PRICE_MOON_24H: +1216% in 24h \u2014 exit liquidity may be crowded"
+      ],
+      "execution_score": 51.4,
+      "score_parts": {
+        "depth": 16.1,
+        "turnover_sanity": 9.4,
+        "age": 2.0,
+        "trader_breadth": 15.0,
+        "flow_balance": 8.9
+      },
+      "max_trade_usd": {
+        "0.5pct": 101.76,
+        "1pct": 204.54,
+        "2pct": 413.26
+      },
+      "impact_by_size_pct": {
+        "100": 0.491,
+        "500": 2.41,
+        "1000": 4.706,
+        "5000": 19.802,
+        "10000": 33.058,
+        "50000": 71.175
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 10.9892,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 11.2392,
+        "one_way_cost_usd": 280.98,
+        "round_trip_cost_pct_est": 22.4784,
+        "round_trip_cost_usd_est": 561.96
+      },
+      "chunks_for_1pct": 13,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "SANTAHAT / SOL",
+      "base_symbol": "SANTAHAT",
+      "address": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 27435.9278,
+      "volume_h24_usd": 2879999.18792097,
+      "volume_h1_usd": 15116.8939836795,
+      "buys_h24": 53334,
+      "sells_h24": 38148,
+      "unique_traders_h24": 11954,
+      "buy_share_pct": 58.3,
+      "base_price_usd": 0.0001343233397635228,
+      "change_h24_pct": 498.093,
+      "change_h1_pct": 7.542,
+      "pool_created_at": "2026-12-07T17:16:30Z",
+      "age_hours": 10.13,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 104.972,
+      "flags": [
+        "NEW_POOL: created 10.1h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $27,436 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 105.0x reserve \u2014 verify flow is real",
+        "PRICE_MOON_24H: +498% in 24h \u2014 exit liquidity may be crowded"
+      ],
+      "execution_score": 47.6,
+      "score_parts": {
+        "depth": 14.4,
+        "turnover_sanity": 7.9,
+        "age": 2.0,
+        "trader_breadth": 15.0,
+        "flow_balance": 8.3
+      },
+      "max_trade_usd": {
+        "0.5pct": 68.93,
+        "1pct": 138.57,
+        "2pct": 279.96
+      },
+      "impact_by_size_pct": {
+        "100": 0.724,
+        "500": 3.517,
+        "1000": 6.794,
+        "5000": 26.712,
+        "10000": 42.162,
+        "50000": 78.471
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 15.415,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 15.665,
+        "one_way_cost_usd": 391.63,
+        "round_trip_cost_pct_est": 31.33,
+        "round_trip_cost_usd_est": 783.25
+      },
+      "chunks_for_1pct": 19,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "SATINU / SOL",
+      "base_symbol": "SATINU",
+      "address": "8EeUmkprcYJTsk3rP6myx9rozXm3RWfhM7mSCMhco6S",
+      "dex": "pumpswap",
+      "origin": "new",
+      "reserve_usd": 27141.9567,
+      "volume_h24_usd": 13941.7020233096,
+      "volume_h1_usd": 13941.7020233096,
+      "buys_h24": 82,
+      "sells_h24": 9,
+      "unique_traders_h24": 83,
+      "buy_share_pct": 90.1,
+      "base_price_usd": 0.0020166550494172906,
+      "change_h24_pct": 14993.874,
+      "change_h1_pct": 14993.874,
+      "pool_created_at": "2026-12-08T03:22:33Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Active",
+      "vol_reserve_ratio": 0.514,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $27,142 \u2014 even $500 moves price hard",
+        "PRICE_MOON_24H: +14994% in 24h \u2014 exit liquidity may be crowded"
+      ],
+      "execution_score": 46.5,
+      "score_parts": {
+        "depth": 14.3,
+        "turnover_sanity": 20.0,
+        "age": 2.0,
+        "trader_breadth": 8.2,
+        "flow_balance": 2.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 68.2,
+        "1pct": 137.08,
+        "2pct": 276.96
+      },
+      "impact_by_size_pct": {
+        "100": 0.731,
+        "500": 3.553,
+        "1000": 6.863,
+        "5000": 26.924,
+        "10000": 42.425,
+        "50000": 78.652
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 15.556,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 15.806,
+        "one_way_cost_usd": 395.15,
+        "round_trip_cost_pct_est": 31.612,
+        "round_trip_cost_usd_est": 790.3
+      },
+      "chunks_for_1pct": 19,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "pilly / SOL",
+      "base_symbol": "pilly",
+      "address": "DhJ5JhWuNxKMeBuX3cEYR8mxdjPDTjyJtrUmDaCSAMzD",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 1910.8317,
+      "volume_h24_usd": 6837.4429900137,
+      "volume_h1_usd": 6837.4429900137,
+      "buys_h24": 75,
+      "sells_h24": 102,
+      "unique_traders_h24": 68,
+      "buy_share_pct": 42.4,
+      "base_price_usd": 1.95415038921667e-06,
+      "change_h24_pct": -47.696,
+      "change_h1_pct": -47.696,
+      "pool_created_at": "2026-12-08T03:22:41Z",
+      "age_hours": 0.02,
+      "depth_tier": "Micro",
+      "heat": "Overheated",
+      "vol_reserve_ratio": 3.578,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $1,911 \u2014 even $500 moves price hard",
+        "OVERHEATED: 24h volume is 3.6x reserve",
+        "PRICE_CRASH_24H: -48% in 24h"
+      ],
+      "execution_score": 37.9,
+      "score_parts": {
+        "depth": 2.8,
+        "turnover_sanity": 16.7,
+        "age": 2.0,
+        "trader_breadth": 7.9,
+        "flow_balance": 8.5
+      },
+      "max_trade_usd": {
+        "0.5pct": 4.8,
+        "1pct": 9.65,
+        "2pct": 19.5
+      },
+      "impact_by_size_pct": {
+        "100": 9.475,
+        "500": 34.354,
+        "1000": 51.14,
+        "5000": 83.957,
+        "10000": 91.279,
+        "50000": 98.125
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 72.3502,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 72.6002,
+        "one_way_cost_usd": 1815.0,
+        "round_trip_cost_pct_est": 145.2004,
+        "round_trip_cost_usd_est": 3630.01
+      },
+      "chunks_for_1pct": 260,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "LAURA / SOL",
+      "base_symbol": "LAURA",
+      "address": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+      "dex": "pumpswap",
+      "origin": "trending",
+      "reserve_usd": 3153.5475,
+      "volume_h24_usd": 1805229.71294039,
+      "volume_h1_usd": 609.4296655534,
+      "buys_h24": 110180,
+      "sells_h24": 63930,
+      "unique_traders_h24": 9786,
+      "buy_share_pct": 63.3,
+      "base_price_usd": 3.386986991892973e-06,
+      "change_h24_pct": -99.918,
+      "change_h1_pct": 22.83,
+      "pool_created_at": "2026-12-07T00:45:46Z",
+      "age_hours": 26.64,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 572.444,
+      "flags": [
+        "YOUNG_POOL: created 1.1d ago",
+        "MICRO_LIQUIDITY: reserve $3,154 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 572.4x reserve \u2014 verify flow is real",
+        "PRICE_CRASH_24H: -100% in 24h"
+      ],
+      "execution_score": 37.8,
+      "score_parts": {
+        "depth": 5.0,
+        "turnover_sanity": 3.5,
+        "age": 7.0,
+        "trader_breadth": 15.0,
+        "flow_balance": 7.3
+      },
+      "max_trade_usd": {
+        "0.5pct": 7.92,
+        "1pct": 15.93,
+        "2pct": 32.18
+      },
+      "impact_by_size_pct": {
+        "100": 5.964,
+        "500": 24.076,
+        "1000": 38.808,
+        "5000": 76.025,
+        "10000": 86.38,
+        "50000": 96.943
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 61.323,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 61.573,
+        "one_way_cost_usd": 1539.33,
+        "round_trip_cost_pct_est": 123.146,
+        "round_trip_cost_usd_est": 3078.65
+      },
+      "chunks_for_1pct": 157,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "DOGE PAID / SOL",
+      "base_symbol": "DOGE PAID",
+      "address": "Dn8y3qyTGHgHAxuUksUFV3toetF6C7n29aoRHnnTUMnv",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 2280.517,
+      "volume_h24_usd": 1352.8059518486,
+      "volume_h1_usd": 1352.8059518486,
+      "buys_h24": 31,
+      "sells_h24": 18,
+      "unique_traders_h24": 7,
+      "buy_share_pct": 63.3,
+      "base_price_usd": 7.19496848340651e-07,
+      "change_h24_pct": 178.937,
+      "change_h1_pct": 178.937,
+      "pool_created_at": "2026-12-08T03:22:20Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Active",
+      "vol_reserve_ratio": 0.593,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $2,281 \u2014 even $500 moves price hard",
+        "PRICE_MOON_24H: +179% in 24h \u2014 exit liquidity may be crowded",
+        "FEW_TRADERS: 7 unique traders in 24h"
+      ],
+      "execution_score": 36.8,
+      "score_parts": {
+        "depth": 3.6,
+        "turnover_sanity": 20.0,
+        "age": 2.0,
+        "trader_breadth": 3.9,
+        "flow_balance": 7.3
+      },
+      "max_trade_usd": {
+        "0.5pct": 5.73,
+        "1pct": 11.52,
+        "2pct": 23.27
+      },
+      "impact_by_size_pct": {
+        "100": 8.063,
+        "500": 30.483,
+        "1000": 46.723,
+        "5000": 81.43,
+        "10000": 89.765,
+        "50000": 97.77
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 68.6764,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 68.9264,
+        "one_way_cost_usd": 1723.16,
+        "round_trip_cost_pct_est": 137.8529,
+        "round_trip_cost_usd_est": 3446.32
+      },
+      "chunks_for_1pct": 218,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "zcat / SOL",
+      "base_symbol": "zcat",
+      "address": "8z2FJ41DWEfAmvmccz3ENyYCT9bXEfEbkmoAzeUAtFHQ",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 715.5035,
+      "volume_h24_usd": 227.75648665,
+      "volume_h1_usd": 227.75648665,
+      "buys_h24": 51,
+      "sells_h24": 39,
+      "unique_traders_h24": 13,
+      "buy_share_pct": 56.7,
+      "base_price_usd": 2.401502975806862e-07,
+      "change_h24_pct": -13.001,
+      "change_h1_pct": -13.001,
+      "pool_created_at": "2026-12-08T03:22:27Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Active",
+      "vol_reserve_ratio": 0.318,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $716 \u2014 even $500 moves price hard",
+        "FEW_TRADERS: 13 unique traders in 24h"
+      ],
+      "execution_score": 35.6,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 20.0,
+        "age": 2.0,
+        "trader_breadth": 4.9,
+        "flow_balance": 8.7
+      },
+      "max_trade_usd": {
+        "0.5pct": 1.8,
+        "1pct": 3.61,
+        "2pct": 7.3
+      },
+      "impact_by_size_pct": {
+        "100": 21.846,
+        "500": 58.292,
+        "1000": 73.651,
+        "5000": 93.323,
+        "10000": 96.546,
+        "50000": 99.29
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 87.4814,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 87.7314,
+        "one_way_cost_usd": 2193.28,
+        "round_trip_cost_pct_est": 175.4627,
+        "round_trip_cost_usd_est": 4386.57
+      },
+      "chunks_for_1pct": 692,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "SPINU / SOL",
+      "base_symbol": "SPINU",
+      "address": "F2Fhsi4bgDUUokSp3VZExY9D5R7Z8tV7PLm5smLkSCst",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 142.786,
+      "volume_h24_usd": 63.9415952404,
+      "volume_h1_usd": 63.9415952404,
+      "buys_h24": 17,
+      "sells_h24": 23,
+      "unique_traders_h24": 7,
+      "buy_share_pct": 42.5,
+      "base_price_usd": 1.7755181106011528e-07,
+      "change_h24_pct": -89.344,
+      "change_h1_pct": -89.344,
+      "pool_created_at": "2026-12-08T03:22:39Z",
+      "age_hours": 0.02,
+      "depth_tier": "Micro",
+      "heat": "Active",
+      "vol_reserve_ratio": 0.448,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $143 \u2014 even $500 moves price hard",
+        "PRICE_CRASH_24H: -89% in 24h",
+        "FEW_TRADERS: 7 unique traders in 24h"
+      ],
+      "execution_score": 34.4,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 20.0,
+        "age": 2.0,
+        "trader_breadth": 3.9,
+        "flow_balance": 8.5
+      },
+      "max_trade_usd": {
+        "0.5pct": 0.36,
+        "1pct": 0.72,
+        "2pct": 1.46
+      },
+      "impact_by_size_pct": {
+        "100": 58.345,
+        "500": 87.505,
+        "1000": 93.336,
+        "5000": 98.592,
+        "10000": 99.291,
+        "50000": 99.857
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 97.2236,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 97.4736,
+        "one_way_cost_usd": 2436.84,
+        "round_trip_cost_pct_est": 194.9471,
+        "round_trip_cost_usd_est": 4873.68
+      },
+      "chunks_for_1pct": 3467,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "GTA$$$$AA / SOL",
+      "base_symbol": "GTA$$$$AA",
+      "address": "6fbXDET8kj3YuHRbDJim8FGwn41v3PoEcui9b2kUh7Fk",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 379.5008,
+      "volume_h24_usd": 69.6750496249,
+      "volume_h1_usd": 69.6750496249,
+      "buys_h24": 14,
+      "sells_h24": 17,
+      "unique_traders_h24": 5,
+      "buy_share_pct": 45.2,
+      "base_price_usd": 7.806283326399146e-08,
+      "change_h24_pct": -71.821,
+      "change_h1_pct": -71.821,
+      "pool_created_at": "2026-12-08T03:22:21Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.184,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $380 \u2014 even $500 moves price hard",
+        "PRICE_CRASH_24H: -72% in 24h",
+        "FEW_TRADERS: 5 unique traders in 24h"
+      ],
+      "execution_score": 29.0,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 14.7,
+        "age": 2.0,
+        "trader_breadth": 3.3,
+        "flow_balance": 9.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 0.95,
+        "1pct": 1.92,
+        "2pct": 3.87
+      },
+      "impact_by_size_pct": {
+        "100": 34.512,
+        "500": 72.49,
+        "1000": 84.051,
+        "5000": 96.344,
+        "10000": 98.138,
+        "50000": 99.622
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 92.9454,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 93.1954,
+        "one_way_cost_usd": 2329.89,
+        "round_trip_cost_pct_est": 186.3909,
+        "round_trip_cost_usd_est": 4659.77
+      },
+      "chunks_for_1pct": 1305,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "NOSEGOES. / SOL",
+      "base_symbol": "NOSEGOES.",
+      "address": "BuiiTNWaqcpsgh9Tp4qqcrF8s7WJzEwvo1DRF2t2QNJA",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 97.4839,
+      "volume_h24_usd": 602.602516836,
+      "volume_h1_usd": 602.602516836,
+      "buys_h24": 9,
+      "sells_h24": 18,
+      "unique_traders_h24": 7,
+      "buy_share_pct": 33.3,
+      "base_price_usd": 8.784585205920205e-08,
+      "change_h24_pct": -95.237,
+      "change_h1_pct": -95.237,
+      "pool_created_at": "2026-12-08T03:21:57Z",
+      "age_hours": 0.04,
+      "depth_tier": "Micro",
+      "heat": "Overheated",
+      "vol_reserve_ratio": 6.182,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $97 \u2014 even $500 moves price hard",
+        "OVERHEATED: 24h volume is 6.2x reserve",
+        "PRICE_CRASH_24H: -95% in 24h",
+        "FEW_TRADERS: 7 unique traders in 24h"
+      ],
+      "execution_score": 27.9,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 15.3,
+        "age": 2.0,
+        "trader_breadth": 3.9,
+        "flow_balance": 6.7
+      },
+      "max_trade_usd": {
+        "0.5pct": 0.24,
+        "1pct": 0.49,
+        "2pct": 0.99
+      },
+      "impact_by_size_pct": {
+        "100": 67.231,
+        "500": 91.118,
+        "1000": 95.352,
+        "5000": 99.035,
+        "10000": 99.515,
+        "50000": 99.903
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 98.0876,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 98.3376,
+        "one_way_cost_usd": 2458.44,
+        "round_trip_cost_pct_est": 196.6752,
+        "round_trip_cost_usd_est": 4916.88
+      },
+      "chunks_for_1pct": 5078,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "Dog Think / SOL",
+      "base_symbol": "Dog Think",
+      "address": "BtKd9c4Q3Z87ZnQeY8JFcojmtZfzLMoKjv42QXKin1N6",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 1094.962,
+      "volume_h24_usd": 158.7379094627,
+      "volume_h1_usd": 158.7379094627,
+      "buys_h24": 10,
+      "sells_h24": 10,
+      "unique_traders_h24": 6,
+      "buy_share_pct": 50.0,
+      "base_price_usd": 1.3846640215893108e-06,
+      "change_h24_pct": -18.606,
+      "change_h1_pct": -18.606,
+      "pool_created_at": "2026-12-08T03:22:51Z",
+      "age_hours": 0.02,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.145,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $1,095 \u2014 even $500 moves price hard",
+        "FEW_TRADERS: 6 unique traders in 24h"
+      ],
+      "execution_score": 27.6,
+      "score_parts": {
+        "depth": 0.4,
+        "turnover_sanity": 11.6,
+        "age": 2.0,
+        "trader_breadth": 3.6,
+        "flow_balance": 10.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 2.75,
+        "1pct": 5.53,
+        "2pct": 11.17
+      },
+      "impact_by_size_pct": {
+        "100": 15.444,
+        "500": 47.734,
+        "1000": 64.621,
+        "5000": 90.131,
+        "10000": 94.809,
+        "50000": 98.917
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 82.035,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 82.285,
+        "one_way_cost_usd": 2057.12,
+        "round_trip_cost_pct_est": 164.5699,
+        "round_trip_cost_usd_est": 4114.25
+      },
+      "chunks_for_1pct": 453,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "BetOnBlak / SOL",
+      "base_symbol": "BetOnBlak",
+      "address": "2uyHok8KEXyP1rYzX8kKvUhPzDmVGGRTobwuwJMTbHW5",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 412.9121,
+      "volume_h24_usd": 61.6865238176,
+      "volume_h1_usd": 61.6865238176,
+      "buys_h24": 23,
+      "sells_h24": 21,
+      "unique_traders_h24": 5,
+      "buy_share_pct": 52.3,
+      "base_price_usd": 5.186749196983102e-07,
+      "change_h24_pct": -68.865,
+      "change_h1_pct": -68.865,
+      "pool_created_at": "2026-12-08T03:22:45Z",
+      "age_hours": 0.02,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.149,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $413 \u2014 even $500 moves price hard",
+        "PRICE_CRASH_24H: -69% in 24h",
+        "FEW_TRADERS: 5 unique traders in 24h"
+      ],
+      "execution_score": 26.7,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 11.9,
+        "age": 2.0,
+        "trader_breadth": 3.3,
+        "flow_balance": 9.5
+      },
+      "max_trade_usd": {
+        "0.5pct": 1.04,
+        "1pct": 2.09,
+        "2pct": 4.21
+      },
+      "impact_by_size_pct": {
+        "100": 32.631,
+        "500": 70.776,
+        "1000": 82.887,
+        "5000": 96.035,
+        "10000": 97.977,
+        "50000": 99.589
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 92.3717,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 92.6217,
+        "one_way_cost_usd": 2315.54,
+        "round_trip_cost_pct_est": 185.2434,
+        "round_trip_cost_usd_est": 4631.09
+      },
+      "chunks_for_1pct": 1199,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "OTTER / SOL",
+      "base_symbol": "OTTER",
+      "address": "4fDaTYsZV1VmiaBPAAXSuJRjyCwfuosAiVVnCznxQR7L",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 539.0976,
+      "volume_h24_usd": 89.0188452476,
+      "volume_h1_usd": 89.0188452476,
+      "buys_h24": 23,
+      "sells_h24": 17,
+      "unique_traders_h24": 3,
+      "buy_share_pct": 57.5,
+      "base_price_usd": 2.089651569083319e-06,
+      "change_h24_pct": 25.436,
+      "change_h1_pct": 25.436,
+      "pool_created_at": "2026-12-08T03:23:01Z",
+      "age_hours": 0.02,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.165,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $539 \u2014 even $500 moves price hard",
+        "FEW_TRADERS: 3 unique traders in 24h"
+      ],
+      "execution_score": 26.3,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 13.2,
+        "age": 2.0,
+        "trader_breadth": 2.6,
+        "flow_balance": 8.5
+      },
+      "max_trade_usd": {
+        "0.5pct": 1.35,
+        "1pct": 2.72,
+        "2pct": 5.5
+      },
+      "impact_by_size_pct": {
+        "100": 27.06,
+        "500": 64.973,
+        "1000": 78.768,
+        "5000": 94.885,
+        "10000": 97.375,
+        "50000": 99.464
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 90.2674,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 90.5174,
+        "one_way_cost_usd": 2262.94,
+        "round_trip_cost_pct_est": 181.0348,
+        "round_trip_cost_usd_est": 4525.87
+      },
+      "chunks_for_1pct": 919,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "GT$$$$$AA / SOL",
+      "base_symbol": "GT$$$$$AA",
+      "address": "AmPXTcQKC7ESUvfHW8zLzNdMFEtQBkLfNuoV2NLKX2KZ",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 32.7203,
+      "volume_h24_usd": 3310.6719162235,
+      "volume_h1_usd": 3310.6719162235,
+      "buys_h24": 250,
+      "sells_h24": 172,
+      "unique_traders_h24": 45,
+      "buy_share_pct": 59.2,
+      "base_price_usd": 1.6791523496677627e-08,
+      "change_h24_pct": -98.883,
+      "change_h1_pct": -98.883,
+      "pool_created_at": "2026-12-08T03:22:08Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Extreme turnover",
+      "vol_reserve_ratio": 101.181,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $33 \u2014 even $500 moves price hard",
+        "EXTREME_TURNOVER: 24h volume is 101.2x reserve \u2014 verify flow is real",
+        "PRICE_CRASH_24H: -99% in 24h",
+        "FEW_TRADERS: 45 unique traders in 24h"
+      ],
+      "execution_score": 25.3,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 8.0,
+        "age": 2.0,
+        "trader_breadth": 7.1,
+        "flow_balance": 8.2
+      },
+      "max_trade_usd": {
+        "0.5pct": 0.08,
+        "1pct": 0.17,
+        "2pct": 0.33
+      },
+      "impact_by_size_pct": {
+        "100": 85.94,
+        "500": 96.832,
+        "1000": 98.39,
+        "5000": 99.674,
+        "10000": 99.837,
+        "50000": 99.967
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 99.3498,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 99.5998,
+        "one_way_cost_usd": 2490.0,
+        "round_trip_cost_pct_est": 199.1997,
+        "round_trip_cost_usd_est": 4979.99
+      },
+      "chunks_for_1pct": 15129,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "kittylick / SOL",
+      "base_symbol": "kittylick",
+      "address": "HwXx2wR2mpRF5LJarhHP3GHdqv1qtyAbTzVxF7ZGn4BD",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 851.0861,
+      "volume_h24_usd": 145.5827384325,
+      "volume_h1_usd": 145.5827384325,
+      "buys_h24": 1,
+      "sells_h24": 3,
+      "unique_traders_h24": 3,
+      "buy_share_pct": 25.0,
+      "base_price_usd": 1.04844912172362e-06,
+      "change_h24_pct": -39.458,
+      "change_h1_pct": -39.458,
+      "pool_created_at": "2026-12-08T03:22:25Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.171,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $851 \u2014 even $500 moves price hard",
+        "PRICE_CRASH_24H: -39% in 24h",
+        "FEW_TRADERS: 3 unique traders in 24h"
+      ],
+      "execution_score": 23.3,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 13.7,
+        "age": 2.0,
+        "trader_breadth": 2.6,
+        "flow_balance": 5.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 2.14,
+        "1pct": 4.3,
+        "2pct": 8.68
+      },
+      "impact_by_size_pct": {
+        "100": 19.028,
+        "500": 54.022,
+        "1000": 70.149,
+        "5000": 92.157,
+        "10000": 95.918,
+        "50000": 99.156
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 85.4542,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 85.7042,
+        "one_way_cost_usd": 2142.61,
+        "round_trip_cost_pct_est": 171.4084,
+        "round_trip_cost_usd_est": 4285.21
+      },
+      "chunks_for_1pct": 582,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "34% / SOL",
+      "base_symbol": "34%",
+      "address": "5ZTfn7wcub6LkJJhiCtTSwksDmZnXjCYovJhZCi4CueV",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 2788.8396,
+      "volume_h24_usd": 35.4246889654,
+      "volume_h1_usd": 35.4246889654,
+      "buys_h24": 13,
+      "sells_h24": 8,
+      "unique_traders_h24": 5,
+      "buy_share_pct": 61.9,
+      "base_price_usd": 3.4112630569774753e-06,
+      "change_h24_pct": 112.011,
+      "change_h1_pct": 112.011,
+      "pool_created_at": "2026-12-08T03:22:48Z",
+      "age_hours": 0.02,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.013,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $2,789 \u2014 even $500 moves price hard",
+        "PRICE_MOON_24H: +112% in 24h \u2014 exit liquidity may be crowded",
+        "FEW_TRADERS: 5 unique traders in 24h"
+      ],
+      "execution_score": 18.4,
+      "score_parts": {
+        "depth": 4.5,
+        "turnover_sanity": 1.0,
+        "age": 2.0,
+        "trader_breadth": 3.3,
+        "flow_balance": 7.6
+      },
+      "max_trade_usd": {
+        "0.5pct": 7.01,
+        "1pct": 14.09,
+        "2pct": 28.46
+      },
+      "impact_by_size_pct": {
+        "100": 6.692,
+        "500": 26.393,
+        "1000": 41.764,
+        "5000": 78.193,
+        "10000": 87.762,
+        "50000": 97.287
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 64.1944,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 64.4444,
+        "one_way_cost_usd": 1611.11,
+        "round_trip_cost_pct_est": 128.8888,
+        "round_trip_cost_usd_est": 3222.22
+      },
+      "chunks_for_1pct": 178,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "Fox / SOL",
+      "base_symbol": "Fox",
+      "address": "9EHQk4bSfLCwcuLzRDtcdSrsNHgtdzNaEa2M3bftSu9H",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 2543.8858,
+      "volume_h24_usd": 70.0878943241,
+      "volume_h1_usd": 70.0878943241,
+      "buys_h24": 6,
+      "sells_h24": 3,
+      "unique_traders_h24": 3,
+      "buy_share_pct": 66.7,
+      "base_price_usd": 3.2653343690864456e-06,
+      "change_h24_pct": 93.381,
+      "change_h1_pct": 93.381,
+      "pool_created_at": "2026-12-08T03:22:58Z",
+      "age_hours": 0.02,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.028,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $2,544 \u2014 even $500 moves price hard",
+        "FEW_TRADERS: 3 unique traders in 24h"
+      ],
+      "execution_score": 17.6,
+      "score_parts": {
+        "depth": 4.1,
+        "turnover_sanity": 2.2,
+        "age": 2.0,
+        "trader_breadth": 2.6,
+        "flow_balance": 6.7
+      },
+      "max_trade_usd": {
+        "0.5pct": 6.39,
+        "1pct": 12.85,
+        "2pct": 25.96
+      },
+      "impact_by_size_pct": {
+        "100": 7.289,
+        "500": 28.218,
+        "1000": 44.015,
+        "5000": 79.72,
+        "10000": 88.716,
+        "50000": 97.519
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 66.2788,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 66.5288,
+        "one_way_cost_usd": 1663.22,
+        "round_trip_cost_pct_est": 133.0577,
+        "round_trip_cost_usd_est": 3326.44
+      },
+      "chunks_for_1pct": 195,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "$VRTX / SOL",
+      "base_symbol": "$VRTX",
+      "address": "6qiAhcGGpfi8FRweKKaLPiPpPk4j4aMrHQ7PYcBmQyjx",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 1084.2292,
+      "volume_h24_usd": 86.5304695643,
+      "volume_h1_usd": 86.5304695643,
+      "buys_h24": 14,
+      "sells_h24": 6,
+      "unique_traders_h24": 3,
+      "buy_share_pct": 70.0,
+      "base_price_usd": 1.6601409397551508e-06,
+      "change_h24_pct": -54.053,
+      "change_h1_pct": -54.053,
+      "pool_created_at": "2026-12-08T03:22:38Z",
+      "age_hours": 0.02,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.08,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $1,084 \u2014 even $500 moves price hard",
+        "PRICE_CRASH_24H: -54% in 24h",
+        "FEW_TRADERS: 3 unique traders in 24h"
+      ],
+      "execution_score": 17.4,
+      "score_parts": {
+        "depth": 0.4,
+        "turnover_sanity": 6.4,
+        "age": 2.0,
+        "trader_breadth": 2.6,
+        "flow_balance": 6.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 2.72,
+        "1pct": 5.48,
+        "2pct": 11.06
+      },
+      "impact_by_size_pct": {
+        "100": 15.574,
+        "500": 47.979,
+        "1000": 64.846,
+        "5000": 90.218,
+        "10000": 94.858,
+        "50000": 98.927
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 82.1797,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 82.4297,
+        "one_way_cost_usd": 2060.74,
+        "round_trip_cost_pct_est": 164.8594,
+        "round_trip_cost_usd_est": 4121.48
+      },
+      "chunks_for_1pct": 457,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "$CAT / SOL",
+      "base_symbol": "$CAT",
+      "address": "EtRRj1KN4cF3Vewn942WfL2KCfRcTYSnjRyLXjFrARkt",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 834.5125,
+      "volume_h24_usd": 29.8964441505,
+      "volume_h1_usd": 29.8964441505,
+      "buys_h24": 12,
+      "sells_h24": 11,
+      "unique_traders_h24": 2,
+      "buy_share_pct": 52.2,
+      "base_price_usd": 9.9035339179095e-07,
+      "change_h24_pct": -35.303,
+      "change_h1_pct": -35.303,
+      "pool_created_at": "2026-12-08T03:22:21Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.036,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $835 \u2014 even $500 moves price hard",
+        "PRICE_CRASH_24H: -35% in 24h",
+        "FEW_TRADERS: 2 unique traders in 24h"
+      ],
+      "execution_score": 16.5,
+      "score_parts": {
+        "depth": 0.0,
+        "turnover_sanity": 2.9,
+        "age": 2.0,
+        "trader_breadth": 2.0,
+        "flow_balance": 9.6
+      },
+      "max_trade_usd": {
+        "0.5pct": 2.1,
+        "1pct": 4.21,
+        "2pct": 8.52
+      },
+      "impact_by_size_pct": {
+        "100": 19.333,
+        "500": 54.51,
+        "1000": 70.559,
+        "5000": 92.298,
+        "10000": 95.995,
+        "50000": 99.172
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 85.697,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 85.947,
+        "one_way_cost_usd": 2148.67,
+        "round_trip_cost_pct_est": 171.8939,
+        "round_trip_cost_usd_est": 4297.35
+      },
+      "chunks_for_1pct": 594,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "SUDS / SOL",
+      "base_symbol": "SUDS",
+      "address": "9HdztSkYvday5vvBK7Sn5Po8Rx9EPcKp3XqDvaY7ShVQ",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 1345.7154,
+      "volume_h24_usd": 18.0140421476,
+      "volume_h1_usd": 18.0140421476,
+      "buys_h24": 7,
+      "sells_h24": 4,
+      "unique_traders_h24": 4,
+      "buy_share_pct": 63.6,
+      "base_price_usd": 1.6982755317831304e-06,
+      "change_h24_pct": 2.088,
+      "change_h1_pct": 2.088,
+      "pool_created_at": "2026-12-08T03:22:22Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.013,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $1,346 \u2014 even $500 moves price hard",
+        "FEW_TRADERS: 4 unique traders in 24h"
+      ],
+      "execution_score": 14.6,
+      "score_parts": {
+        "depth": 1.3,
+        "turnover_sanity": 1.0,
+        "age": 2.0,
+        "trader_breadth": 3.0,
+        "flow_balance": 7.3
+      },
+      "max_trade_usd": {
+        "0.5pct": 3.38,
+        "1pct": 6.8,
+        "2pct": 13.73
+      },
+      "impact_by_size_pct": {
+        "100": 12.939,
+        "500": 42.631,
+        "1000": 59.778,
+        "5000": 88.139,
+        "10000": 93.696,
+        "50000": 98.672
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 78.7933,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 79.0433,
+        "one_way_cost_usd": 1976.08,
+        "round_trip_cost_pct_est": 158.0866,
+        "round_trip_cost_usd_est": 3952.17
+      },
+      "chunks_for_1pct": 368,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "MONKEY / SOL",
+      "base_symbol": "MONKEY",
+      "address": "CqCRe5D8cgXe7HJTYSqxfTMbupMWhfgPLhanWVcFfWwv",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 1059.2765,
+      "volume_h24_usd": 13.5246484132,
+      "volume_h1_usd": 13.5246484132,
+      "buys_h24": 6,
+      "sells_h24": 5,
+      "unique_traders_h24": 2,
+      "buy_share_pct": 54.5,
+      "base_price_usd": 8.913962212787885e-07,
+      "change_h24_pct": -19.732,
+      "change_h1_pct": -19.732,
+      "pool_created_at": "2026-12-08T03:22:24Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.013,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $1,059 \u2014 even $500 moves price hard",
+        "FEW_TRADERS: 2 unique traders in 24h"
+      ],
+      "execution_score": 14.4,
+      "score_parts": {
+        "depth": 0.3,
+        "turnover_sanity": 1.0,
+        "age": 2.0,
+        "trader_breadth": 2.0,
+        "flow_balance": 9.1
+      },
+      "max_trade_usd": {
+        "0.5pct": 2.66,
+        "1pct": 5.35,
+        "2pct": 10.81
+      },
+      "impact_by_size_pct": {
+        "100": 15.882,
+        "500": 48.561,
+        "1000": 65.375,
+        "5000": 90.422,
+        "10000": 94.97,
+        "50000": 98.952
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 82.5181,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 82.7681,
+        "one_way_cost_usd": 2069.2,
+        "round_trip_cost_pct_est": 165.5362,
+        "round_trip_cost_usd_est": 4138.41
+      },
+      "chunks_for_1pct": 468,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "OTTER / SOL",
+      "base_symbol": "OTTER",
+      "address": "HDqi8AYSGm8gR56wJffoUaMDvgfcF8sRybZzncjBNkYr",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 1578.9752,
+      "volume_h24_usd": 14.61287055,
+      "volume_h1_usd": 14.61287055,
+      "buys_h24": 4,
+      "sells_h24": 2,
+      "unique_traders_h24": 3,
+      "buy_share_pct": 66.7,
+      "base_price_usd": 1.9813662409827494e-06,
+      "change_h24_pct": 19.036,
+      "change_h1_pct": 19.036,
+      "pool_created_at": "2026-12-08T03:22:17Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.009,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $1,579 \u2014 even $500 moves price hard",
+        "FEW_TRADERS: 3 unique traders in 24h"
+      ],
+      "execution_score": 14.0,
+      "score_parts": {
+        "depth": 2.0,
+        "turnover_sanity": 0.7,
+        "age": 2.0,
+        "trader_breadth": 2.6,
+        "flow_balance": 6.7
+      },
+      "max_trade_usd": {
+        "0.5pct": 3.97,
+        "1pct": 7.97,
+        "2pct": 16.11
+      },
+      "impact_by_size_pct": {
+        "100": 11.242,
+        "500": 38.775,
+        "1000": 55.882,
+        "5000": 86.363,
+        "10000": 92.683,
+        "50000": 98.446
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 75.9997,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 76.2497,
+        "one_way_cost_usd": 1906.24,
+        "round_trip_cost_pct_est": 152.4994,
+        "round_trip_cost_usd_est": 3812.48
+      },
+      "chunks_for_1pct": 314,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    },
+    {
+      "name": "FRG / SOL",
+      "base_symbol": "FRG",
+      "address": "urpNAWpiLBGgP6wKZtSR2CLyiEKWQ9Jj2wwusf3d1hP",
+      "dex": "pump-fun",
+      "origin": "new",
+      "reserve_usd": 1330.1387,
+      "volume_h24_usd": 16.8275745924,
+      "volume_h1_usd": 16.8275745924,
+      "buys_h24": 2,
+      "sells_h24": 0,
+      "unique_traders_h24": 2,
+      "buy_share_pct": 100.0,
+      "base_price_usd": 1.678683315691978e-06,
+      "change_h24_pct": 0.0,
+      "change_h1_pct": 0.0,
+      "pool_created_at": "2026-12-08T03:22:24Z",
+      "age_hours": 0.03,
+      "depth_tier": "Micro",
+      "heat": "Quiet",
+      "vol_reserve_ratio": 0.013,
+      "flags": [
+        "NEW_POOL: created 0.0h ago \u2014 liquidity can vanish or be pulled",
+        "MICRO_LIQUIDITY: reserve $1,330 \u2014 even $500 moves price hard",
+        "FEW_TRADERS: 2 unique traders in 24h"
+      ],
+      "execution_score": 6.2,
+      "score_parts": {
+        "depth": 1.2,
+        "turnover_sanity": 1.0,
+        "age": 2.0,
+        "trader_breadth": 2.0,
+        "flow_balance": 0.0
+      },
+      "max_trade_usd": {
+        "0.5pct": 3.34,
+        "1pct": 6.72,
+        "2pct": 13.57
+      },
+      "impact_by_size_pct": {
+        "100": 13.071,
+        "500": 42.916,
+        "1000": 60.058,
+        "5000": 88.26,
+        "10000": 93.764,
+        "50000": 98.687
+      },
+      "your_trade": {
+        "trade_usd": 2500.0,
+        "impact_pct": 78.9872,
+        "fee_pct": 0.25,
+        "one_way_cost_pct": 79.2372,
+        "one_way_cost_usd": 1980.93,
+        "round_trip_cost_pct_est": 158.4744,
+        "round_trip_cost_usd_est": 3961.86
+      },
+      "chunks_for_1pct": 373,
+      "verdict": "Punishing impact \u2014 size down or use a deeper pool"
+    }
+  ]
+}
